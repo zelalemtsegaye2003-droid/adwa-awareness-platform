@@ -1,0 +1,30 @@
+{
+  "name": "adwa-awareness-platform",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start",
+    "test:awareness": "bun test --include ./src/lib/awareness/tests/",
+    "seed:awareness": "bun scripts/seed-awareness.cjs",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "^16.4.5",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "bun-types": "^1.3.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postfix": "^4",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.1.1",
+    "tailwindcss": "^4",
+    "tw-animate-css": "^1.3.5",
+    "typescript": "^5"
+  }
+}
